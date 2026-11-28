@@ -238,8 +238,8 @@ h1, h2, h3, h4 {
 }
 
 .hero-title {
-  font-size: clamp(2.5rem, 5.5vw, 4rem);
-  line-height: 1.05;
+  font-size: clamp(1.85rem, 6.2vw, 4rem);
+  line-height: 1.06;
 }
 
 h1 {
@@ -383,6 +383,8 @@ main {
   font-weight: 700;
   font-size: 1rem;
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-link:hover {
@@ -462,6 +464,8 @@ main {
   font-family: var(--font-sans);
   font-size: 0.82rem;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: transform 150ms ease, border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
 }
@@ -1014,6 +1018,22 @@ main {
 /* ==========================================================================
    Responsive Collapse (< 768px)
    ========================================================================== */
+html,
+body {
+  overflow-x: clip;
+}
+
+.hero-grid > *,
+.split-grid > *,
+.grid-2 > *,
+.grid-3 > * {
+  min-width: 0;
+}
+
+.data-table td {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 920px) {
   .hero-grid,
   .split-grid,
@@ -1025,16 +1045,98 @@ main {
 }
 
 @media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .header-inner {
+    min-height: 56px;
+    gap: 10px;
+  }
+
+  .brand-link {
+    font-size: 0.94rem;
+    gap: 8px;
+  }
+
+  .brand-badge {
+    width: 28px;
+    height: 28px;
+    font-size: 0.72rem;
+  }
+
+  .header-right {
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
   .nav-links,
   .social-nav-link {
     display: none;
   }
 
+  .theme-toggle {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+    gap: 6px;
+  }
+
   .nav-toggle {
     display: inline-flex;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+  }
+
+  .section {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  .section--hero {
+    padding-top: 28px;
+    padding-bottom: 32px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .memphis-art-box {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .memphis-art-box svg {
+    width: 84px;
+    height: auto;
+    flex-shrink: 0;
   }
 
   .grid-2 {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .theme-toggle [data-theme-label] {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 7.6vw, 2.25rem);
+  }
+
+  .btn {
+    padding: 11px 16px;
+    font-size: 0.88rem;
   }
 }
