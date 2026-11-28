@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jayesh Ingle — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Jayesh Ingle. I like to make code work. Learning C++, tracking achievements, and building on GitHub Pages.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("jayesh_theme_v1");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html">
+        <span class="brand-badge" aria-hidden="true">JI</span>
+        <span>Jayesh Ingle</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a class="nav-link is-active" href="./index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="./learning.html">Learning</a>
+        <a class="nav-link" href="./achievements.html">Achievements</a>
+      </nav>
+
+      <div class="header-right">
+        <a class="social-nav-link" href="https://www.linkedin.com/in/jayesh-ingle-36083832b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="social-nav-link" href="https://www.instagram.com/jayeshingle0112?knvt=em14YTN1ZDd5cmln" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-theme-icon>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <span data-theme-label>Light Mode</span>
+        </button>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" data-nav-toggle aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-links">
+        <a class="nav-link is-active" href="./index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="./learning.html">Learning (C++)</a>
+        <a class="nav-link" href="./achievements.html">Achievements</a>
+        <a class="nav-link" href="https://www.linkedin.com/in/jayesh-ingle-36083832b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="nav-link" href="https://www.instagram.com/jayeshingle0112?knvt=em14YTN1ZDd5cmln" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="section section--hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div style="margin-bottom: 16px;">
+              <span class="theme-pill-indicator">
+                <span class="status-dot" aria-hidden="true"></span>
+                Active &middot; Learning C++
+              </span>
+            </div>
+
+            <h1 class="hero-title">Jayesh Ingle</h1>
+            <p class="lead" style="margin-top: 14px; margin-bottom: 14px;">
+              I like to make code work.
+            </p>
+            <p>
+              Hi, my name is <strong>Jayesh Ingle</strong>. I enjoy figuring out how software runs
+              under the hood, debugging broken logic, and turning ideas into reliable programs.
+              Currently learning <strong>C++</strong> and sharing my progress and achievements here.
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px;">
+              <a class="btn btn-primary glow-area" href="./learning.html">Open Learning: C++</a>
+              <a class="btn btn-secondary glow-area" href="./achievements.html">View Achievements</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-stack">
+            <!-- Corporate Memphis Flat Geometric Vector Illustration (adapts to Dark Mode tokens) -->
+            <div class="memphis-art-box glow-area">
+              <div>
+                <p class="label-caps" style="margin-bottom: 6px;">Builder Mode</p>
+                <p style="font-weight: 600; color: var(--text); margin: 0;">Making code work</p>
+                <p class="text-small" style="margin-top: 4px;">Hover anywhere for glow &middot; toggle Light/Dark above</p>
+              </div>
+              <svg width="110" height="96" viewBox="0 0 110 96" fill="none" aria-hidden="true">
+                <circle cx="88" cy="20" r="14" fill="var(--yellow)" opacity="0.85"></circle>
+                <rect x="8" y="64" width="94" height="24" rx="12" fill="var(--surface)" stroke="var(--border)"></rect>
+                <!-- Bendy limbs & geometric body -->
+                <path d="M40 48 C30 34, 18 40, 16 26" stroke="var(--text)" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M62 48 C74 36, 86 42, 90 28" stroke="var(--text)" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M45 64 L40 82" stroke="var(--text)" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M58 64 L66 82" stroke="var(--text)" stroke-width="5" stroke-linecap="round"></path>
+                <rect x="38" y="38" width="26" height="30" rx="12" fill="var(--primary)"></rect>
+                <circle cx="51" cy="24" r="9" fill="var(--accent)"></circle>
+                <rect x="64" y="48" width="20" height="14" rx="4" fill="var(--secondary)"></rect>
+              </svg>
+            </div>
+
+            <aside class="card glow-area" aria-label="Extra Data Profile">
+              <div class="card-meta">
+                <span class="label-caps">Extra Data</span>
+                <span class="tag">jayesh-api.github.io</span>
+              </div>
+
+              <table class="data-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Name</th>
+                    <td>Jayesh Ingle</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mindset</th>
+                    <td>Make code work</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Learning</th>
+                    <td>C++ (Core, Memory, STL)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Tools</th>
+                    <td>Git, GitHub, CLI, HTML/CSS/JS</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">LinkedIn</th>
+                    <td>
+                      <a href="https://www.linkedin.com/in/jayesh-ingle-36083832b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">
+                        jayesh-ingle-36083832b
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Instagram</th>
+                    <td>
+                      <a href="https://www.instagram.com/jayeshingle0112?knvt=em14YTN1ZDd5cmln" target="_blank" rel="noopener noreferrer">
+                        @jayeshingle0112
+                      </a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Notes -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="card glow-area">
+            <div>
+              <p class="label-caps" style="margin-bottom: 10px;">01 &middot; Approach</p>
+              <h2 style="margin-bottom: 12px;">Code that actually runs cleanly.</h2>
+              <p>
+                Good engineering starts with curiosity: reading errors closely, understanding why
+                a line behaves the way it does, and building clean habits from day one.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="tag tag--secondary">Make code work</span>
+              <span class="text-small" style="color: var(--text-muted);">C++ &amp; Web</span>
+            </div>
+          </div>
+
+          <ul class="list-stack" aria-label="Working Notes">
+            <li class="glow-area">
+              <span><strong>01.</strong> Break problems down into small, testable parts until every piece works.</span>
+              <span class="tag">Core</span>
+            </li>
+            <li class="glow-area">
+              <span><strong>02.</strong> Build C++ fundamentals: types, pointers, references, OOP, and STL.</span>
+              <span class="tag tag--accent">C++</span>
+            </li>
+            <li class="glow-area">
+              <span><strong>03.</strong> Keep code organized and version-controlled with Git and GitHub.</span>
+              <span class="tag">Git</span>
+            </li>
+            <li class="glow-area">
+              <span><strong>04.</strong> Share learning progress and shipped milestones openly.</span>
+              <span class="tag tag--secondary">Log</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Pages -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="label-caps" style="margin-bottom: 6px;">02 &middot; Directory</p>
+            <h2>Explore sections</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card glow-area">
+            <div>
+              <div class="card-meta">
+                <span class="label-caps">Page 01</span>
+                <span class="tag tag--secondary">Active: C++</span>
+              </div>
+              <h3 style="margin-bottom: 10px;">Learning Section</h3>
+              <p>
+                My active <strong>C++</strong> curriculum covering syntax, pointers and memory,
+                OOP, STL containers, compiler tooling, and an interactive checklist.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="font-mono text-small" style="color: var(--text-muted);">learning.html</span>
+              <a class="btn btn-primary btn-sm" href="./learning.html">Open Learning &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card glow-area">
+            <div>
+              <div class="card-meta">
+                <span class="label-caps">Page 02</span>
+                <span class="tag tag--accent">Archive</span>
+              </div>
+              <h3 style="margin-bottom: 10px;">Achievements Section</h3>
+              <p>
+                Filterable cards and chronological ledger tracking shipped websites, C++
+                milestones, certificates, and competitions.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="font-mono text-small" style="color: var(--text-muted);">achievements.html</span>
+              <a class="btn btn-secondary btn-sm" href="./achievements.html">Open Achievements &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="label-caps" style="margin-bottom: 6px;">03 &middot; Connect</p>
+            <h2>Find me online</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card glow-area">
+            <div>
+              <div class="card-meta">
+                <span class="label-caps">Professional</span>
+                <span class="tag">LinkedIn</span>
+              </div>
+              <h3 style="margin-bottom: 8px;">LinkedIn</h3>
+              <p class="text-small">Connect for projects, coding updates, and collaboration.</p>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-outline btn-sm" href="https://www.linkedin.com/in/jayesh-ingle-36083832b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">Open LinkedIn &rarr;</a>
+            </div>
+          </div>
+
+          <div class="card glow-area">
+            <div>
+              <div class="card-meta">
+                <span class="label-caps">Social Updates</span>
+                <span class="tag tag--accent">Instagram</span>
+              </div>
+              <h3 style="margin-bottom: 8px;">Instagram</h3>
+              <p class="text-small">Follow day-to-day updates at @jayeshingle0112.</p>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-outline btn-sm" href="https://www.instagram.com/jayeshingle0112?knvt=em14YTN1ZDd5cmln" target="_blank" rel="noopener noreferrer">Open Instagram &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="./index.html">
+            <span class="brand-badge" aria-hidden="true">JI</span>
+            <span>Jayesh Ingle</span>
+          </a>
+          <p class="text-small" style="margin-top: 12px;">
+            Personal portfolio website. I like to make code work, learn C++, and track achievements.
+          </p>
+        </div>
+
+        <div>
+          <p class="label-caps">Pages</p>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./learning.html">Learning (C++)</a></li>
+            <li><a href="./achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="label-caps">Connect</p>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/jayesh-ingle-36083832b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/jayeshingle0112?knvt=em14YTN1ZDd5cmln" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Jayesh Ingle &middot; Make code work</span>
+        <span>jayesh-api.github.io</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
